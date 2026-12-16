@@ -33,6 +33,8 @@
 
 之後有新版時，在 APP 的「家人設定 › 更新與維護 › 檢查更新」就能直接更新，不必重新下載。
 
+> 1.0.6 以前的版本不能直接更新到 1.0.7（APP 的內部名稱改了）：請先記下設定、移除舊版，再安裝新版。
+
 ## 需要的權限與用途
 
 | 權限 | 用途 |
@@ -47,7 +49,7 @@
 | 網路 | 檢查新版；開啟 AI 看圖時傳送圖片給家人選定的 AI |
 
 > 「粗體、高對比、反轉、縮放顯示」要改的是系統的安全設定，Android 只允許用電腦的 adb 授權一次：
-> 手機開啟 USB 偵錯、接上電腦後執行 `adb shell pm grant tw.myeyes.app android.permission.WRITE_SECURE_SETTINGS`。
+> 手機開啟 USB 偵錯、接上電腦後執行 `adb shell pm grant tw.myeyes.family android.permission.WRITE_SECURE_SETTINGS`。
 > 沒授權時其他功能照常可用，只是這幾項不能調。
 
 ## 隱私
