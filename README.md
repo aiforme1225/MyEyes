@@ -18,6 +18,7 @@
 | 大字閱讀、放大鏡 | 把畫面文字用超大字重新排版；或局部放大 |
 | LINE 打給家人 | 喊名字就幫忙撥 LINE 電話；LINE 來電時會念出是誰、問要不要接 |
 | 手機電話打給家人 | 喊名字就直接撥出；手機來電時念出是誰（用你設定的稱呼）、問要不要接（選用，預設關閉） |
+| 天氣、農民曆 | 喊「OK Lucky，天氣」念今天的天氣（選用，預設關閉，要先選地區）；喊「農民曆」念農曆日期、宜和不宜 |
 | AI 看圖（選用，預設關閉） | 家人填入自己申請的 AI 金鑰後，可以描述照片或畫面內容 |
 | APP 內更新 | 家人在「家人設定」按「檢查更新」就能更新到新版 |
 
@@ -48,7 +49,7 @@
 | 電話（選用） | 用說的打給家人（說「確定」後才撥出）、接聽、掛斷；家人在設定裡開啟這些功能時才會詢問 |
 | 聯絡人（選用） | 手機來電時把電話簿的名字換成你設定的稱呼；只查名單上的號碼，不儲存、不上傳 |
 | 安裝應用程式 | APP 內更新 |
-| 網路 | 檢查新版；開啟 AI 看圖時傳送圖片給家人選定的 AI |
+| 網路 | 檢查新版；開啟 AI 看圖時傳送圖片給家人選定的 AI；開啟天氣時查詢天氣預報 |
 
 > 「粗體、高對比、反轉、縮放顯示」要改的是系統的安全設定，Android 只允許用電腦的 adb 授權一次：
 > 手機開啟 USB 偵錯、接上電腦後執行 `adb shell pm grant tw.myeyes.family android.permission.WRITE_SECURE_SETTINGS`。
@@ -58,11 +59,14 @@
 
 - 螢幕內容、照片、聲音都只在手機上處理，**不會上傳**
 - 唯一例外是「AI 看圖」：預設關閉，家人開啟並填入金鑰後，喊指令時才把當下的畫面或照片傳給家人選定的 AI 服務
+- 「天氣」預設關閉；開啟後問天氣時，只把你選的地區的大概座標傳給 Open-Meteo，不使用手機定位
 - APP 不含廣告、不蒐集使用資料
 
 ## 第三方元件
 
-本 APP 使用 Noto Sans TC 字型（SIL Open Font License 1.1）、sherpa-onnx 與 ONNX Runtime（Apache 2.0／MIT）、PP-OCR 文字辨識模型（Apache 2.0）、Google ML Kit（ML Kit 服務條款）、AndroidX 與 Jetpack Compose（Apache 2.0）等元件，著作權屬於各原作者。
+本 APP 使用 Noto Sans TC 字型（SIL Open Font License 1.1）、sherpa-onnx 與 ONNX Runtime（Apache 2.0／MIT）、PP-OCR 文字辨識模型（Apache 2.0）、Google ML Kit（ML Kit 服務條款）、AndroidX 與 Jetpack Compose（Apache 2.0）、lunar 農曆套件（MIT，Copyright (c) 2018 6tail）等元件，著作權屬於各原作者。
+
+天氣資料：[Open-Meteo.com](https://open-meteo.com/)（CC BY 4.0）；鄉鎮市區座標：[GeoNames](https://www.geonames.org/)（CC BY 4.0，只取名稱與座標並四捨五入）。
 
 ## 更新紀錄
 
